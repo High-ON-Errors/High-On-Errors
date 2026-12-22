@@ -1,104 +1,83 @@
-# `> AKSHAT.exe`
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=Cybersecurity+Enthusiast;Exploring+Cloud+Security;Learning+Ethical+Hacking;Building.+Breaking.+Securing](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00FF9C\&center=true\&vCenter=true\&width=650\&lines=Cybersecurity+Enthusiast;Exploring+Cloud+Security;Learning+Ethical+Hacking;Building.+Breaking.+Securing)." />
-\</p>
+<div align="center">
+  <img src="assets/profile-banner.webp" width="100%" alt="Pixel art profile banner"/>
+</div>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/FOCUS-CYBERSECURITY-00ff9c?style=for-the-badge&labelColor=101820](https://img.shields.io/badge/FOCUS-CYBERSECURITY-00ff9c?style=for-the-badge\&labelColor=101820)" />
-&#x20; \<img src="[https://img.shields.io/badge/INTEREST-CLOUD_SECURITY-00d9ff?style=for-the-badge&labelColor=101820](https://img.shields.io/badge/INTEREST-CLOUD_SECURITY-00d9ff?style=for-the-badge\&labelColor=101820)" />
-&#x20; \<img src="[https://img.shields.io/badge/STATUS-LEARNING-00ff9c?style=for-the-badge&labelColor=101820](https://img.shields.io/badge/STATUS-LEARNING-00ff9c?style=for-the-badge\&labelColor=101820)" />
-\</p>
+<br/>
+
+<h1 align="center">
+  <code>AKSHAT<span style="color:#00D9E8">.exe</span></code>
+</h1>
+
+<p align="center">
+  <samp>CYBERSECURITY ENTHUSIAST</samp>
+  <br/>
+  <sub>Learning to understand, test and secure systems.</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-00D9E8?style=flat-square&labelColor=080D20"/>
+  <img src="https://img.shields.io/badge/INTEREST-CLOUD_SECURITY-A8D99A?style=flat-square&labelColor=080D20"/>
+  <img src="https://img.shields.io/badge/EXPLORING-PENTESTING-FF354F?style=flat-square&labelColor=080D20"/>
+</p>
 
 ---
 
-### `whoami`
+### `01 / whoami`
 
 ```bash
 $ whoami
 Akshat
 
-$ cat current_status.txt
-Class 12 Student
-Aspiring Cybersecurity Engineer
-Interested in Cloud Security & Penetration Testing
+$ current_status
+Student | Aspiring Cybersecurity Engineer
+
+$ interests
+Cloud Security
+Penetration Testing
+Linux & Networking
+Python Automation
 ```
 
-I'm interested in understanding how systems work, how vulnerabilities emerge, and how digital infrastructure can be secured.
+### `02 / about`
 
-Currently developing my foundations in programming, Linux, networking and cybersecurity through practical projects and continuous learning.
+I'm currently learning cybersecurity, with a particular interest in
+cloud security and penetration testing.
 
----
+I enjoy exploring Linux, understanding how systems work,
+and building practical projects as I develop my technical skills.
 
-### `tech_stack`
+### `03 / toolkit`
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode](https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode)" /> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode&theme=dark"/>
+</p>
 
----
-
-### `currently_exploring`
+### `04 / currently_exploring`
 
 - Linux and system administration
-- Computer networking and protocols
-- Python programming and automation
-- Ethical hacking fundamentals
-- Web application security
-- Cloud infrastructure and security
-- Vulnerability assessment
+- Networking fundamentals
+- Python scripting and automation
+- Web security and penetration testing
+- Cloud infrastructure and security fundamentals
+
+### `05 / projects`
+
+<p align="center">
+  <sub>Building practical projects. More coming soon.</sub>
+</p>
+
+### `06 / github_activity`
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=High-ON-Errors&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=High-ON-Errors&layout=compact&theme=github_dark&hide_border=true"/>
+</p>
 
 ---
 
-### `learning_path`
-
-```text
-        PROGRAMMING
-             |
-      LINUX & NETWORKING
-             |
-  CYBERSECURITY FUNDAMENTALS
-             |
-     PENETRATION TESTING
-             |
-       CLOUD SECURITY
-```
-
----
-
-### `featured_projects`
-
-> Projects will appear here as I build and publish them.
-
----
-
-### `github_activity`
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=High-ON-Errors&show_icons=true&theme=transparent&hide_border=true&title_color=00ff9c&icon_color=00d9ff&text_color=c9d1d9](https://github-readme-stats.vercel.app/api?username=High-ON-Errors\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=00ff9c\&icon_color=00d9ff\&text_color=c9d1d9)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=High-ON-Errors&layout=compact&theme=transparent&hide_border=true&title_color=00ff9c&text_color=c9d1d9](https://github-readme-stats.vercel.app/api/top-langs/?username=High-ON-Errors\&layout=compact\&theme=transparent\&hide_border=true\&title_color=00ff9c\&text_color=c9d1d9)" height="165" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=High-ON-Errors&theme=github-compact&hide_border=true&color=00ff9c&line=00d9ff&point=ffffff](https://github-readme-activity-graph.vercel.app/graph?username=High-ON-Errors\&theme=github-compact\&hide_border=true\&color=00ff9c\&line=00d9ff\&point=ffffff)" width="100%" />
-\</p>
-
----
-
-### `connect`
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/High-ON-Errors](https://github.com/High-ON-Errors)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-High--ON--Errors-00ff9c?style=for-the-badge&logo=github&logoColor=white&labelColor=101820](https://img.shields.io/badge/GitHub-High--ON--Errors-00ff9c?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=101820)" />
-&#x20; \</a>
-\</p>
-
----
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/ACCESS-GRANTED-00ff9c?style=flat-square&labelColor=101820](https://img.shields.io/badge/ACCESS-GRANTED-00ff9c?style=flat-square\&labelColor=101820)" />
-\</p>
-
-\<p align="center">
-&#x20; \<code>KEEP LEARNING. KEEP BUILDING. KEEP SECURING.\</code>
-\</p>
-
-
+<p align="center">
+  <code>LEARN</code> · <code>EXPLORE</code> · <code>SECURE</code>
+  <br/><br/>
+  <sub>Building quietly. Improving continuously.</sub>
+</p>
